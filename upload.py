@@ -3,7 +3,7 @@ import json
 import glob
 import requests
 
-FOLDER = "reality-rewired-videos"
+FOLDER = "."
 DONE_FILE = "uploaded.json"
 MAX_PER_RUN = 4
 
